@@ -62,11 +62,11 @@ Final-year data science student with hands-on experience in data analysis, machi
 
 ---
 
-## GitHub stats
+## Currently
 
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=hanaabd984-lgtm&show_icons=true&hide_border=false&bg_color=0d1117&title_color=ffffff&text_color=c9c9c9&icon_color=ffffff&border_color=30363d"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanaabd984-lgtm&layout=compact&bg_color=0d1117&title_color=ffffff&text_color=c9c9c9&border_color=30363d"/>
-</p>
+- Preparing my master's thesis in data science
+- Exploring deep learning with PyTorch
+- Building data dashboards and web apps
+- Open to internships, collaborations and learning from others
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a4a4a,100:000000&height=100&section=footer&animation=waving" width="100%" alt="footer"/>

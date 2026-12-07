@@ -10,9 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINK"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <a href="https://YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-666666?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/hana-abdellioua-605128311"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:hanaabd984@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
@@ -55,19 +54,19 @@ Final-year data science student with hands-on experience in data analysis, machi
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Employee Attrition Dashboard](https://github.com/YOUR_USERNAME/REPO)** | Interactive dashboard predicting employee resignations | Python, XGBoost, Random Forest |
-| **[Commercial Management App](https://github.com/YOUR_USERNAME/REPO)** | Cross-platform sales management app (PC and mobile) with cloud sync | React, Capacitor, JavaScript |
-| **[Web Scraping Project](https://github.com/YOUR_USERNAME/REPO)** | Scraper collecting Algeria's cultural heritage list from Wikipedia | Python |
-| **[Bitcoin Volatility (GARCH)](https://github.com/YOUR_USERNAME/REPO)** | Replication of an ARCH/GARCH/EGARCH study on Bitcoin returns | Python / R |
-| **[Online Retail Cleaning](https://github.com/YOUR_USERNAME/REPO)** | Cleaning pipeline for a messy retail dataset | Python, Pandas |
+| **[Employee Attrition Dashboard](https://github.com/hanaabd984-lgtm/REPO)** | Interactive dashboard predicting employee resignations | Python, XGBoost, Random Forest |
+| **[Commercial Management App](https://github.com/hanaabd984-lgtm/REPO)** | Cross-platform sales management app (PC and mobile) with cloud sync | React, Capacitor, JavaScript |
+| **[Web Scraping Project](https://github.com/hanaabd984-lgtm/REPO)** | Scraper collecting Algeria's cultural heritage list from Wikipedia | Python |
+| **[Bitcoin Volatility (GARCH)](https://github.com/hanaabd984-lgtm/REPO)** | Replication of an ARCH/GARCH/EGARCH study on Bitcoin returns | Python / R |
+| **[Online Retail Cleaning](https://github.com/hanaabd984-lgtm/REPO)** | Cleaning pipeline for a messy retail dataset | Python, Pandas |
 
 ---
 
 ## GitHub stats
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=false&bg_color=0d1117&title_color=ffffff&text_color=c9c9c9&icon_color=ffffff&border_color=30363d"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&bg_color=0d1117&title_color=ffffff&text_color=c9c9c9&border_color=30363d"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=hanaabd984-lgtm&show_icons=true&hide_border=false&bg_color=0d1117&title_color=ffffff&text_color=c9c9c9&icon_color=ffffff&border_color=30363d"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanaabd984-lgtm&layout=compact&bg_color=0d1117&title_color=ffffff&text_color=c9c9c9&border_color=30363d"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a4a4a,100:000000&height=100&section=footer&animation=waving" width="100%" alt="footer"/>

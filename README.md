@@ -1,4 +1,4 @@
-<img src="banner.svg" width="100%" alt="Hi, I'm Hana - Data Scientist"/>
+<img src="banner.svg?v=2" width="100%" alt="Hi, I'm Hana - Data Scientist"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=C9C9C9&center=true&vCenter=true&width=640&height=40&lines=Data+Scientist;Python%2C+R+and+JavaScript;Web+scraping+and+web+apps;Turning+raw+data+into+decisions" alt="Typing animation"/>
